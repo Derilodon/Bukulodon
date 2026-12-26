@@ -1,0 +1,47 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@theme {
+    --color-paper: #F6F8FB;
+    --color-paper-deep: #EBF0F6;
+    --color-surface: #FFFFFF;
+    --color-ink: #122033;
+    --color-ink-muted: #46566B;
+    --color-rule: #CFD9E6;
+    --color-accent: #1B365D;
+    --color-accent-hover: #122540;
+    --color-saved: #1E5641;
+    --color-saved-surface: #ECF4F0;
+    --color-danger: #9B2C2C;
+    --color-error-surface: #FDF2F2;
+
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Georgia, Cambria, serif;
+}
+
+@layer base {
+    html {
+        background-color: var(--color-paper);
+        color: var(--color-ink);
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 2px;
+    }
+}
+
+.cover-placeholder {
+    background-image:
+        linear-gradient(90deg, rgba(18, 32, 51, 0.16) 0px, rgba(18, 32, 51, 0.05) 10px, transparent 14px),
+        linear-gradient(180deg, #E9EEF5 0%, #DCE4EF 100%);
+}
